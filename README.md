@@ -16,9 +16,9 @@ English | [简体中文](./README.zh-CN.md)
 
 This tool provides a way similar to the DOM structure of the **Element** tag debugging page in ChromeDevtools to inspect ZRender elements, and also provides some similar [`document.querySelectorAll()`](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll) APIs to query and select ZRender elements globally.
 
-![showcase](https://wang1212.github.io/zrender-inspector/assets/showcase.webp)
+![showcase](https://wang1212.dev/zrender-inspector/assets/showcase.webp)
 
-[Online example](https://wang1212.github.io/zrender-inspector/examples/index.html)
+[Online example](https://wang1212.dev/zrender-inspector/examples/index.html)
 
 ## Usage
 

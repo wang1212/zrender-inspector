@@ -16,9 +16,9 @@
 
 该工具提供类似 ChromeDevtools 中 **Element** 标签调试页面 DOM 结构的方式来对 ZRender 元素进行检查，同时提供一些类似 [`document.querySelectorAll()`](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll) 的 APIs 从全局对 ZRender 元素进行查询选择。
 
-![showcase](https://wang1212.github.io/zrender-inspector/assets/showcase.webp)
+![showcase](https://wang1212.dev/zrender-inspector/assets/showcase.webp)
 
-[在线示例](https://wang1212.github.io/zrender-inspector/examples/index.html)
+[在线示例](https://wang1212.dev/zrender-inspector/examples/index.html)
 
 ## 用法
 
